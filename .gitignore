@@ -3,3 +3,5 @@ release/*
 *.obj
 *.exe
 *.pdb
+config.bat
+node_modules
